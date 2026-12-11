@@ -1,6 +1,6 @@
 # How to Handle Amazon CAPTCHA When Scraping
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-handle-amazon-captcha/blob/main/15-How-to-Handle-Amazon-CAPTCHA-When-Scraping.png)](https://oxylabs.io/products/scraper-api/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-handle-amazon-captcha/blob/main/15-How-to-Handle-Amazon-CAPTCHA-When-Scraping.png)](https://oxylabs.io/products/web-api/scrape/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Take a look at the process of handling CAPTCHAs when collecting public data from Amazon with [Amazon Scraper API](https://oxylabs.io/products/scraper-api/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877). You can find the full guide on our [blog](https://oxylabs.io/blog/bypass-amazon-captcha?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877).
+Take a look at the process of handling CAPTCHAs when collecting public data from Amazon with the [Amazon Scraper](https://oxylabs.io/products/web-api/scrape/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877) endpoint in [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877). You can find the full guide on our [blog](https://oxylabs.io/blog/bypass-amazon-captcha?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877).
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
@@ -65,6 +65,8 @@ with open('with_captcha.html', 'w') as file:
 ```
 
 ## Using Amazon Scraper API
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-handle-amazon-captcha&groupid=877) instead.
 
 The API is designed to avoid CAPTCHAs.
 
